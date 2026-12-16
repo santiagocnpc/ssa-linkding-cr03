@@ -1,0 +1,23 @@
+test_acceptance_only_covers_the_named_package (test_gates.GateTests.test_acceptance_only_covers_the_named_package) ... ok
+test_bandit_confidence_and_severity (test_gates.GateTests.test_bandit_confidence_and_severity) ... ok
+test_bandit_error_is_not_a_pass (test_gates.GateTests.test_bandit_error_is_not_a_pass) ... ok
+test_complete_clean_run_passes (test_gates.GateTests.test_complete_clean_run_passes) ... ok
+test_corrupt_json_is_not_a_pass (test_gates.GateTests.test_corrupt_json_is_not_a_pass) ... ok
+test_coverage_error_cannot_be_accepted (test_gates.GateTests.test_coverage_error_cannot_be_accepted) ... ok
+test_critical_acceptance_is_limited_to_30_days (test_gates.GateTests.test_critical_acceptance_is_limited_to_30_days) ... ok
+test_detected_secret_blocks (test_gates.GateTests.test_detected_secret_blocks) ... ok
+test_expired_risk_acceptance_blocks_again (test_gates.GateTests.test_expired_risk_acceptance_blocks_again) ... ok
+test_iac_only_counts_failed_checks (test_gates.GateTests.test_iac_only_counts_failed_checks) ... ok
+test_incomplete_coverage_is_an_error (test_gates.GateTests.test_incomplete_coverage_is_an_error) ... ok
+test_invalid_acceptance_register_is_an_error (test_gates.GateTests.test_invalid_acceptance_register_is_an_error) ... ok
+test_medium_findings_raise_a_warning (test_gates.GateTests.test_medium_findings_raise_a_warning) ... ok
+test_missing_image_is_not_a_pass (test_gates.GateTests.test_missing_image_is_not_a_pass) ... ok
+test_secret_scan_without_findings_passes (test_gates.GateTests.test_secret_scan_without_findings_passes) ... ok
+test_unknown_value_is_an_error (test_gates.GateTests.test_unknown_value_is_an_error) ... ok
+test_valid_risk_acceptance_turns_block_into_warning (test_gates.GateTests.test_valid_risk_acceptance_turns_block_into_warning) ... ok
+test_vulnerability_threshold_blocks_release (test_gates.GateTests.test_vulnerability_threshold_blocks_release) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.058s
+
+OK

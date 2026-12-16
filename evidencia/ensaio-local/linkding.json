@@ -1,0 +1,44 @@
+{
+  "revisao": "f279015767b734c8f9a17c402adaa68bcd9f8d90",
+  "endereco": "http://127.0.0.1:57547",
+  "python": "3.13.18",
+  "django": "6.0.7",
+  "base_de_dados": "SQLite",
+  "utilizador": "conta fictícia sem privilégios de administração",
+  "verificacoes": [
+    {
+      "acao": "Consultar /health",
+      "http": 200,
+      "resposta": {
+        "version": "1.46.2",
+        "status": "healthy"
+      }
+    },
+    {
+      "acao": "Criar «Plano de estudo» via API",
+      "http": 201,
+      "shared": false
+    },
+    {
+      "acao": "Criar «Bibliografia partilhada» via API",
+      "http": 201,
+      "shared": true
+    },
+    {
+      "acao": "Listar bookmarks do proprietário via API",
+      "http": 200,
+      "quantidade": 2
+    },
+    {
+      "acao": "Consultar a lista pública desse utilizador sem autenticação",
+      "http": 200,
+      "quantidade": 1,
+      "titulo": "Bibliografia partilhada"
+    },
+    {
+      "acao": "Autenticar pela interface Web e abrir a coleção com os dois títulos",
+      "http": 200,
+      "destino": "/bookmarks"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "job": "linkding-cr03",
+  "numero": 2,
+  "estado": "FAILURE",
+  "inicio_utc": "2026-12-11T12:32:56.804000+00:00",
+  "duracao_segundos": 558.527,
+  "jenkins": "2.580.3",
+  "agente": "Linux/amd64, contentor Jenkins sobre Debian 13",
+  "checkout_linkding": "f279015767b734c8f9a17c402adaa68bcd9f8d90",
+  "jenkinsfile_sha256": "50420122c5a20ebc76609ffa23d0724907421aa5cac808f2a27251737fa3347d",
+  "imagem_candidata": "sha256:39dc8b34c2019cabc14fed0c7eadf5a0a56e0d98dabdc8ede995532d1ef28f9f",
+  "promocao": "Etapa omitida devido ao bloqueio.",
+  "artefactos_arquivados": [
+    "reports/bandit-versao.txt",
+    "reports/bandit.json",
+    "reports/configuracao.sha256",
+    "reports/docker.txt",
+    "reports/gates.json",
+    "reports/iac.json",
+    "reports/image.json",
+    "reports/imagem-id.txt",
+    "reports/plugins.txt",
+    "reports/pytest.log",
+    "reports/revisao.txt",
+    "reports/sca.json",
+    "reports/testes-politica.txt",
+    "reports/tests.xml",
+    "reports/trivy-versao.txt"
+  ],
+  "pytest": {
+    "tests": "1358",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "396.899",
+    "casos_individuais": 1300,
+    "resumo": "1300 passed, 58 subtests passed in 396.90s (0:06:36)"
+  },
+  "sha256_relatorios_originais": {
+    "bandit": "34fbb61fc3536d551025e569557728c7765988c10a0990b532c1bccfd6a0ed24",
+    "sca": "4821e6ac165cf5d9f522fa5444309454f86712bde8fc5a201b254013344d6efa",
+    "iac": "a4a7fdb20239e8b8ae6ba4328413a1b90b981b824083287aef9540cb0918f12a",
+    "image": "b385b4b9e98e80195b031382d1e8b644169fb3acf9b4e7866c1c8403424b98fe"
+  },
+  "sistema_imagem": {
+    "Family": "debian",
+    "Name": "13.1"
+  }
+}

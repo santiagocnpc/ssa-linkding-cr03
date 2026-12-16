@@ -1,0 +1,66 @@
+{
+    "origem":  "Execução local em Windows. A imagem é a versão publicada em Docker Hub para linux/amd64.",
+    "revisao":  "f279015767b734c8f9a17c402adaa68bcd9f8d90",
+    "versoes":  {
+                    "Bandit":  "1.9.4",
+                    "Trivy":  "0.77.0"
+                },
+    "imagem_publicada":  "docker.io/sissbruecker/linkding@sha256:5e37e0c0a3cb915ab02e432a0c4026e8ad8b3a0f27c9ca9b7cc4feff7d2eefce",
+    "dados_trivy":  {
+                        "Version":  2,
+                        "NextUpdate":  "2026-12-12T07:12:25.561968387Z",
+                        "UpdatedAt":  "2026-12-11T07:12:25.5619691Z",
+                        "DownloadedAt":  "2026-12-11T12:03:06.6681523Z"
+                    },
+    "controlos":  {
+                      "bandit":  {
+                                     "decisao":  "BLOQUEAR",
+                                     "ocorrencias":  18,
+                                     "bloqueantes":  3,
+                                     "por_gravidade":  {
+                                                           "HIGH":  3,
+                                                           "LOW":  6,
+                                                           "MEDIUM":  9
+                                                       },
+                                     "sha256_relatorio_original":  "84b9fdcf4088b3400b49390b34f43b60a5a261f8501544dfb56dc059178838d0",
+                                     "data_UTC":  "2026-12-11T12:03:11Z"
+                                 },
+                      "sca":  {
+                                  "decisao":  "BLOQUEAR",
+                                  "ocorrencias":  51,
+                                  "bloqueantes":  24,
+                                  "por_gravidade":  {
+                                                        "CRITICAL":  2,
+                                                        "HIGH":  22,
+                                                        "LOW":  2,
+                                                        "MEDIUM":  25
+                                                    },
+                                  "sha256_relatorio_original":  "ac636ea0c013d9c745e37fb5319d03bed64eddaff866b41c87205e119d73755d",
+                                  "data_UTC":  "2026-12-11T12:03:06.6936193Z"
+                              },
+                      "iac":  {
+                                  "decisao":  "BLOQUEAR",
+                                  "ocorrencias":  5,
+                                  "bloqueantes":  5,
+                                  "por_gravidade":  {
+                                                        "HIGH":  5
+                                                    },
+                                  "sha256_relatorio_original":  "1b2841e17909d21cc9cb27dfe1c0587bebb99227fb37fd2d962a91a8e798f701",
+                                  "data_UTC":  "2026-12-11T12:02:49.5377083Z"
+                              },
+                      "published-image":  {
+                                              "decisao":  "BLOQUEAR",
+                                              "ocorrencias":  6627,
+                                              "bloqueantes":  801,
+                                              "por_gravidade":  {
+                                                                    "CRITICAL":  11,
+                                                                    "HIGH":  790,
+                                                                    "LOW":  1256,
+                                                                    "MEDIUM":  4517,
+                                                                    "UNKNOWN":  53
+                                                                },
+                                              "sha256_relatorio_original":  "8b2d0ec8b23c4410b21f6f83c937675d25f07fed79100b3ca93ffd8027564244",
+                                              "data_UTC":  "2026-12-11T12:03:53.6488686Z"
+                                          }
+                  }
+}

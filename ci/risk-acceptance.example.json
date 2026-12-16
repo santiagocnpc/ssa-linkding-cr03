@@ -1,0 +1,10 @@
+[
+  {
+    "controlo": "bandit",
+    "id": "B324",
+    "justificacao": "MD5 usado apenas para identificar a revisão do CSS personalizado e o nome de um ficheiro de pré-visualização; não protege segredos nem integridade contra terceiros. Rever se o identificador passar a ter função de segurança.",
+    "responsavel": "Nome do membro do grupo que fez a triagem",
+    "aprovado_em": "2026-12-16",
+    "expira": "2027-03-16"
+  }
+]

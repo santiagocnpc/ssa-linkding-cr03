@@ -1,0 +1,62 @@
+{
+  "decisao": "BLOQUEAR",
+  "controlos": {
+    "bandit": {
+      "decisao": "BLOQUEAR",
+      "ocorrencias": 18,
+      "bloqueantes": 3,
+      "avisos": 6,
+      "aceites": 0,
+      "por_gravidade": {
+        "HIGH": 3,
+        "LOW": 6,
+        "MEDIUM": 9
+      }
+    },
+    "sca": {
+      "decisao": "BLOQUEAR",
+      "ocorrencias": 61,
+      "bloqueantes": 26,
+      "avisos": 33,
+      "aceites": 0,
+      "por_gravidade": {
+        "CRITICAL": 3,
+        "HIGH": 23,
+        "LOW": 2,
+        "MEDIUM": 33
+      }
+    },
+    "iac": {
+      "decisao": "BLOQUEAR",
+      "ocorrencias": 5,
+      "bloqueantes": 5,
+      "avisos": 0,
+      "aceites": 0,
+      "por_gravidade": {
+        "HIGH": 5
+      }
+    },
+    "image": {
+      "decisao": "BLOQUEAR",
+      "ocorrencias": 1043,
+      "bloqueantes": 153,
+      "avisos": 564,
+      "aceites": 0,
+      "por_gravidade": {
+        "CRITICAL": 8,
+        "HIGH": 145,
+        "LOW": 326,
+        "MEDIUM": 502,
+        "UNKNOWN": 62
+      }
+    },
+    "secrets": {
+      "decisao": "PASSAR",
+      "ocorrencias": 0,
+      "bloqueantes": 0,
+      "avisos": 0,
+      "aceites": 0,
+      "por_gravidade": {}
+    }
+  }
+}

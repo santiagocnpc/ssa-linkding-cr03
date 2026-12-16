@@ -1,0 +1,60 @@
+{
+  "jenkins": "2.580.3",
+  "plugins_ativos": 67,
+  "linter": "Jenkinsfile successfully validated.",
+  "jenkinsfile_sha256": "50420122c5a20ebc76609ffa23d0724907421aa5cac808f2a27251737fa3347d",
+  "ensaio": "SSA-verificacao-dos-gates",
+  "execucao": 2,
+  "resultado_job": "FAILURE",
+  "descricao": "Decisão: BLOQUEAR. Ocorrências bloqueantes — Bandit: 3 · Dependências: 24 · Dockerfile: 5 · Imagem publicada: 801.",
+  "decisao": {
+    "decisao": "BLOQUEAR",
+    "controlos": {
+      "bandit": {
+        "decisao": "BLOQUEAR",
+        "ocorrencias": 18,
+        "bloqueantes": 3,
+        "por_gravidade": {
+          "HIGH": 3,
+          "LOW": 6,
+          "MEDIUM": 9
+        }
+      },
+      "sca": {
+        "decisao": "BLOQUEAR",
+        "ocorrencias": 51,
+        "bloqueantes": 24,
+        "por_gravidade": {
+          "CRITICAL": 2,
+          "HIGH": 22,
+          "LOW": 2,
+          "MEDIUM": 25
+        }
+      },
+      "iac": {
+        "decisao": "BLOQUEAR",
+        "ocorrencias": 5,
+        "bloqueantes": 5,
+        "por_gravidade": {
+          "HIGH": 5
+        }
+      },
+      "image": {
+        "decisao": "BLOQUEAR",
+        "ocorrencias": 6627,
+        "bloqueantes": 801,
+        "por_gravidade": {
+          "CRITICAL": 11,
+          "HIGH": 790,
+          "LOW": 1256,
+          "MEDIUM": 4517,
+          "UNKNOWN": 53
+        }
+      }
+    }
+  },
+  "artefactos": [
+    "gates.json",
+    "resultado.txt"
+  ]
+}

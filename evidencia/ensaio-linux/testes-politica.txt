@@ -1,0 +1,14 @@
+test_bandit_confidence_and_severity (test_gates.GateTests.test_bandit_confidence_and_severity) ... ok
+test_bandit_error_is_not_a_pass (test_gates.GateTests.test_bandit_error_is_not_a_pass) ... ok
+test_complete_clean_run_passes (test_gates.GateTests.test_complete_clean_run_passes) ... ok
+test_corrupt_json_is_not_a_pass (test_gates.GateTests.test_corrupt_json_is_not_a_pass) ... ok
+test_iac_only_counts_failed_checks (test_gates.GateTests.test_iac_only_counts_failed_checks) ... ok
+test_incomplete_coverage_is_an_error (test_gates.GateTests.test_incomplete_coverage_is_an_error) ... ok
+test_missing_image_is_not_a_pass (test_gates.GateTests.test_missing_image_is_not_a_pass) ... ok
+test_unknown_value_is_an_error (test_gates.GateTests.test_unknown_value_is_an_error) ... ok
+test_vulnerability_threshold_blocks_release (test_gates.GateTests.test_vulnerability_threshold_blocks_release) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK

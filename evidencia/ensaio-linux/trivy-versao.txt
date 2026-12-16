@@ -1,0 +1,9 @@
+Version: 0.77.0
+Vulnerability DB:
+  Version: 2
+  UpdatedAt: 2026-12-11 07:12:25.5619691 +0000 UTC
+  NextUpdate: 2026-12-12 07:12:25.561968387 +0000 UTC
+  DownloadedAt: 2026-12-11 12:26:56.837660577 +0000 UTC
+Check Bundle:
+  Digest: sha256:b591e9190cff4aa4e385b1a25bccfd9ecf178d3c77fd194e1410b7ce7e1df058
+  DownloadedAt: 2026-12-11 12:26:57.635697619 +0000 UTC

@@ -1,0 +1,46 @@
+{
+  "decisao": "BLOQUEAR",
+  "controlos": {
+    "bandit": {
+      "decisao": "BLOQUEAR",
+      "ocorrencias": 18,
+      "bloqueantes": 3,
+      "por_gravidade": {
+        "HIGH": 3,
+        "LOW": 6,
+        "MEDIUM": 9
+      }
+    },
+    "sca": {
+      "decisao": "BLOQUEAR",
+      "ocorrencias": 51,
+      "bloqueantes": 24,
+      "por_gravidade": {
+        "CRITICAL": 2,
+        "HIGH": 22,
+        "LOW": 2,
+        "MEDIUM": 25
+      }
+    },
+    "iac": {
+      "decisao": "BLOQUEAR",
+      "ocorrencias": 5,
+      "bloqueantes": 5,
+      "por_gravidade": {
+        "HIGH": 5
+      }
+    },
+    "image": {
+      "decisao": "BLOQUEAR",
+      "ocorrencias": 986,
+      "bloqueantes": 148,
+      "por_gravidade": {
+        "CRITICAL": 6,
+        "HIGH": 142,
+        "LOW": 312,
+        "MEDIUM": 473,
+        "UNKNOWN": 53
+      }
+    }
+  }
+}

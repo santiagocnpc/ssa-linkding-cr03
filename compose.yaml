@@ -1,0 +1,40 @@
+services:
+  docker:
+    image: docker:29.3.0-dind@sha256:1ba18449911d01f477a3fc104123c85d677addc60701b14b3fcb5381f9c4a537
+    privileged: true
+    environment:
+      DOCKER_TLS_CERTDIR: /certs
+    volumes:
+      - certificados:/certs/client
+      - imagens:/var/lib/docker
+    healthcheck:
+      test: ["CMD", "docker", "info"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  jenkins:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile
+    depends_on:
+      docker:
+        condition: service_healthy
+    environment:
+      DOCKER_HOST: tcp://docker:2376
+      DOCKER_CERT_PATH: /certs/client
+      DOCKER_TLS_VERIFY: "1"
+      CI_SOURCE_MODE: ${CI_SOURCE_MODE:-local}
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - jenkins:/var/jenkins_home
+      - certificados:/certs/client:ro
+      - ./ci:/opt/ssa-ci/ci:ro
+      - ./infra:/opt/ssa-ci/infra:ro
+
+volumes:
+  jenkins:
+  certificados:
+  imagens:
